@@ -1,0 +1,1 @@
+The QB Software Development Handbook can be found [here](https://github.com/qbrilliance/software-development-handbook).
